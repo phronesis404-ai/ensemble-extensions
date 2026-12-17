@@ -1,0 +1,29 @@
+name: Report an extension
+description: Report a broken, abusive, malicious, or copyright-infringing third-party extension
+labels: ["report"]
+body:
+  - type: input
+    id: extension
+    attributes:
+      label: Extension ID
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+  - type: input
+    id: source
+    attributes:
+      label: Source URL / Repository
+  - type: input
+    id: sha256
+    attributes:
+      label: Package SHA-256
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe the issue, security concern, or takedown request.
+    validations:
+      required: true

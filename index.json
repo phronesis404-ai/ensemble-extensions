@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "name": "Ensemble Third-Party Extensions",
+  "extensions": [
+    {
+      "id": "audio.hd.obsidian",
+      "name": "Obsidian",
+      "version": "1.1.2",
+      "versionCode": 4,
+      "apiVersion": 1,
+      "author": "Obsidian",
+      "description": "Audio streaming and offline downloads for Myspoti: instant 96kHz FLAC Hi-Res and 44.1kHz FLAC CD playback with no required keys (NetEase + Monochrome v2.10), JioSaavn 44.1kHz AAC, QQ Music, YouTube Music InnerTube, optional Tidal OAuth2 PKCE login, Qobuz Direct, Deezer, Amazon Music, and optional Cloud Pool.",
+      "actions": [
+        {
+          "name": "audio.source",
+          "why": "96kHz FLAC Hi-Res, 44.1kHz FLAC CD, and 44.1kHz AAC streaming source for tracks"
+        },
+        {
+          "name": "download.source",
+          "why": "Offline downloads in 96kHz FLAC Hi-Res, 44.1kHz FLAC CD, DASH-FLAC, M4A, and MP3"
+        },
+        {
+          "name": "trackinfo.provide",
+          "why": "Show the active Obsidian source, quality label, and ISRC in track details"
+        },
+        {
+          "name": "webview.page",
+          "why": "Control panel for Tidal login, stream testing, and diagnostic logs"
+        },
+        {
+          "name": "webview.auth",
+          "why": "Direct OAuth2 PKCE sign-in to your Tidal account without copying tokens"
+        },
+        {
+          "name": "settings.page",
+          "why": "Configure source priority, audio quality, credentials, and proxy instances"
+        },
+        {
+          "name": "storage",
+          "why": "Store Tidal OAuth session, instance cache, cooldowns, and diagnostics"
+        },
+        {
+          "name": "notify",
+          "why": "Show notifications for Tidal login, Pool sync, and cache resets"
+        },
+        {
+          "name": "network",
+          "hosts": [
+            "music.163.com",
+            "*.music.163.com",
+            "*.music.126.net",
+            "music-api.gdstudio.xyz",
+            "tracks.monochrome.st",
+            "*.monochrome.st",
+            "*.monochrome.tf",
+            "tidal.com",
+            "*.tidal.com",
+            "qobuz.com",
+            "*.qobuz.com",
+            "mls.kouzu.in",
+            "*.kouzu.in",
+            "api.deezer.com",
+            "www.deezer.com",
+            "*.deezer.com",
+            "www.jiosaavn.com",
+            "*.jiosaavn.com",
+            "*.saavncdn.com",
+            "u.y.qq.com",
+            "c.y.qq.com",
+            "*.qq.com",
+            "music.youtube.com",
+            "www.youtube.com",
+            "*.googlevideo.com",
+            "api.song.link",
+            "*"
+          ],
+          "why": "Connect to audio catalogs and user-configured instances"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/phronesis404-ai/ensemble-extensions/main/packages/audio.hd.obsidian/extension.zip",
+      "sha256": "b75830b5e80f8cd7aa617762f926781596688b7991488dbde77cd5efc9bb4a5d",
+      "size": 66572,
+      "updated_at": "2026-12-17",
+      "category": "tools",
+      "tags": [
+        "obsidian",
+        "flac",
+        "third-party"
+      ],
+      "changelog": "1.1.0 \u2014 Fixed mismatched live tracks and similar titles from the same artist: separated main title from edition tags (Live, Unplugged, Acoustic, Remix), added keyword overlap checks, live album checks, and removed blind fallbacks.",
+      "icon_url": "https://raw.githubusercontent.com/phronesis404-ai/ensemble-extensions/main/packages/audio.hd.obsidian/icon.png",
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "io.github.prakha194.melzo.stream",
+      "name": "Quartz",
+      "version": "1.0.9",
+      "versionCode": 10,
+      "apiVersion": 1,
+      "author": "Prashant",
+      "description": "Streams and downloads audio from YouTube Music (16bit fallback).",
+      "actions": [
+        {
+          "name": "audio.source",
+          "why": "Plays matching track audio (16bit when browser source is unspecified)"
+        },
+        {
+          "name": "download.source",
+          "why": "Finds matching track for download"
+        },
+        {
+          "name": "network",
+          "hosts": [
+            "music.youtube.com",
+            "youtubei.googleapis.com",
+            "*.googlevideo.com"
+          ],
+          "why": "Searches YouTube Music and verifies audio streams"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/phronesis404-ai/ensemble-extensions/main/packages/io.github.prakha194.melzo.stream/extension.zip",
+      "sha256": "ffa229b8666498c0247cf751e733cfd22f562e7e5a40ed17107c4acf0b80af57",
+      "size": 99959,
+      "updated_at": "2026-12-17",
+      "category": "tools",
+      "tags": [
+        "quartz",
+        "youtube-music",
+        "streaming",
+        "downloads",
+        "aac",
+        "16bit",
+        "third-party"
+      ],
+      "changelog": "Stripped parenthetical artist credits from track titles during matching and search.",
+      "icon_url": "https://raw.githubusercontent.com/phronesis404-ai/ensemble-extensions/main/packages/io.github.prakha194.melzo.stream/icon.png",
+      "homepage": "https://github.com/prakha194/Melzo-Extension"
+    }
+  ],
+  "blocked": []
+}
